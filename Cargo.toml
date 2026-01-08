@@ -1,0 +1,17 @@
+[package]
+name = "mt940converter"
+version = "0.1.0"
+edition = "2021"
+authors = ["Rodrigo V. Honorato <rvhonorato@protonmail.com>"]
+description = "Converts MT940 bank statement files to CSV format (YNAB-compatible)"
+license = "0BSD"
+repository = "https://github.com/rvhonorato/mt940converter"
+readme = "README.md"
+keywords = ["mt940", "banking", "csv", "ynab", "finance"]
+
+[dependencies]
+mt940 = "1.1"
+chrono = "0.4"
+rust_decimal = "1.39"
+ollama-rs = "0.3"
+tokio = { version = "1.49", features = ["macros", "rt-multi-thread"] }

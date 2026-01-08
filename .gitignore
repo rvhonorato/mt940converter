@@ -1,0 +1,18 @@
+# Rust
+/target
+
+# Input/Output files
+input.sta
+output.csv
+
+# User-specific configuration
+payee.txt
+
+# Python
+.venv/
+*.pyc
+__pycache__/
+converter.py
+
+# Editor/IDE
+.claude/

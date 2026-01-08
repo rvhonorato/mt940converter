@@ -1,0 +1,8 @@
+# Known Payees Configuration
+# Add one payee name per line
+#
+# NOTE: These will be matched against transaction descriptions, and
+# if found, skip the AI identification
+
+Paypal
+Valve
